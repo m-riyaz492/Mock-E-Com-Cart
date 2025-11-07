@@ -1,5 +1,22 @@
-# Mock E-Com Cart v2
+echo "# Mock E-Com Cart
 
-Full-stack React + Node (MongoDB) mock e-commerce cart.
+Full-stack MERN shopping cart app for Vibe Commerce screening.
 
-See backend/ and frontend/ folders for instructions.
+## Tech Stack
+- React (frontend)
+- Node.js + Express (backend)
+- MongoDB (database)
+- Axios + REST APIs
+
+## Features
+- Product listing
+- Add/remove/update cart
+- Mock checkout (no real payments)
+- Login/Signup (JWT)
+- Responsive design
+
+" > README.md
+
+git add README.md
+git commit -m "Added README"
+git push
