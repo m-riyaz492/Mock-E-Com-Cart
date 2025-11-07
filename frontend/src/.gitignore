@@ -1,0 +1,76 @@
+# =========================
+# 🌐 GLOBAL
+# =========================
+node_modules/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# 🖥 FRONTEND (React)
+# =========================
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.DS_Store
+frontend/coverage/
+frontend/.parcel-cache/
+frontend/.eslintcache
+
+# Ignore React temporary files
+frontend/public/static/
+frontend/public/.cache/
+
+# =========================
+# ⚙️ BACKEND (Node/Express)
+# =========================
+backend/node_modules/
+backend/.env
+backend/.DS_Store
+backend/coverage/
+backend/logs/
+backend/temp/
+backend/uploads/
+backend/debug.log
+
+# =========================
+# 🧪 TESTS & ARTIFACTS
+# =========================
+*.test.js
+*.spec.js
+coverage/
+*.tgz
+
+# =========================
+# 🧰 SYSTEM FILES
+# =========================
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.bak
+*.tmp
+*.orig
+
+# =========================
+# 🗃 MONGODB / DATA
+# =========================
+*.bson
+*.json~
+dump/
+data/
+db/
